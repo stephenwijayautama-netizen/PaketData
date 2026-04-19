@@ -1,16 +1,150 @@
-# React + Vite
+# 📦 Paket Data E-Commerce
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Project ini adalah simulasi website pembelian paket data internet menggunakan React dan json-server sebagai mock backend.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# 🚀 Tech Stack
 
-## React Compiler
+- React (Vite)
+- Tailwind CSS
+- Axios
+- json-server
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+# 📁 Struktur Project
+src/
+├── pages/ # Halaman utama (Login, Dashboard, Packages, Checkout)
+├── components/ # Komponen reusable (Card, Button, dll)
+├── service/ # API layer (axios call)
+├── App.jsx
+├── main.jsx
+db.json # Mock database
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+---
+
+# 🧠 Alasan Design Decision
+
+## 1. Pemisahan Layer (Separation of Concerns)
+
+Project dibagi menjadi:
+- **Pages** → handle UI & flow
+- **Components** → reusable UI
+- **Service** → komunikasi API
+
+👉 Tujuan:
+- code lebih rapi
+- mudah di-maintain
+- scalable
+
+---
+
+## 2. Menggunakan json-server
+
+Dipilih karena:
+- cepat untuk mock backend
+- tidak perlu setup database real
+- cocok untuk technical test
+
+---
+
+## 3. State Management (useState + localStorage)
+
+- useState → untuk state lokal (data, loading, dll)
+- localStorage → untuk menyimpan user login
+
+👉 Alasan:
+- aplikasi masih sederhana
+- tidak perlu over-engineering (Redux, dll)
+
+---
+
+## 4. Client-side Filtering
+
+Filtering dilakukan di frontend:
+- berdasarkan provider
+- kuota
+- nama paket
+
+👉 Alasan:
+- data masih kecil
+- lebih cepat implementasi
+
+---
+
+## 5. Routing (React Router)
+
+Digunakan untuk:
+- navigasi antar halaman
+- menjaga SPA (Single Page Application)
+
+---
+
+# ⚖️ Trade-offs
+
+## 1. Client-side vs Server-side Filtering
+
+✅ Dipilih: Client-side  
+❌ Kekurangan:
+- tidak scalable untuk data besar
+
+👉 Solusi future:
+- pindahkan ke server-side filtering
+
+---
+
+## 2. localStorage untuk Auth
+
+✅ Mudah dan cepat  
+❌ Tidak aman untuk production
+
+👉 Solusi future:
+- gunakan JWT / backend auth
+
+---
+
+## 3. Tanpa Global State (Redux/Zustand)
+
+✅ Lebih simple  
+❌ Bisa sulit jika app besar
+
+👉 Solusi future:
+- gunakan Context API / Zustand
+
+---
+
+## 4. Tanpa Pagination Server-side
+
+Saat ini:
+- data diambil sekaligus
+
+❌ Tidak optimal untuk 10.000 data
+
+👉 Solusi:
+- gunakan pagination API
+
+---
+
+# 🔥 Fitur Utama
+
+- Login (dummy authentication)
+- List paket data
+- Filter paket
+- Detail paket
+- Checkout
+- Riwayat transaksi
+
+---
+
+# ▶️ Cara Menjalankan
+
+```bash
+git clone https://github.com/stephenwijayautama-netizen/PaketData.git
+cd PaketData
+npm install
+npm run dev
+
+Untuk Jalanin Back End
+npx json-server --watch db.json --port 3000
