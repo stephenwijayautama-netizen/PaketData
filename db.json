@@ -1,0 +1,163 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "test@gmail.com",
+      "password": "123456"
+    }
+  ],
+  "packages": [
+    {
+      "id": "1",
+      "name": "Paket Hemat 10GB",
+      "provider": "Telkomsel",
+      "price": 50000,
+      "quota": 10
+    },
+    {
+      "id": "2",
+      "name": "Paket Jumbo 25GB",
+      "provider": "XL",
+      "price": 100000,
+      "quota": 25
+    },
+    {
+      "id": "3",
+      "name": "Paket Jumbo 128GB",
+      "provider": "Indosat",
+      "price": 100000,
+      "quota": 128
+    }
+  ],
+  "transactions": [
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-18T06:36:08.620Z",
+      "id": "hKGTywflLys"
+    },
+    {
+      "userId": "1",
+      "packageId": "2",
+      "name": "Paket Jumbo 25GB",
+      "price": 100000,
+      "date": "2026-04-18T06:37:19.701Z",
+      "id": "CCdhAgMxEW4"
+    },
+    {
+      "userId": "1",
+      "packageId": "2",
+      "name": "Paket Jumbo 25GB",
+      "price": 100000,
+      "date": "2026-04-18T07:00:09.122Z",
+      "id": "iqF7_7nQQf8"
+    },
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-18T07:01:23.702Z",
+      "id": "a3OGiHleKWY"
+    },
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-18T07:01:51.235Z",
+      "id": "Mvqq9snl1V4"
+    },
+    {
+      "userId": "1",
+      "packageId": "2",
+      "name": "Paket Jumbo 25GB",
+      "price": 100000,
+      "date": "2026-04-18T07:02:37.202Z",
+      "id": "iDVwRMcfv7s"
+    },
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-18T07:03:44.819Z",
+      "id": "VrB18D2thDU"
+    },
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-18T07:12:26.570Z",
+      "id": "9la0vQGu1P8"
+    },
+    {
+      "userId": "1",
+      "packageId": "2",
+      "name": "Paket Jumbo 25GB",
+      "price": 100000,
+      "date": "2026-04-18T08:12:44.950Z",
+      "id": "hZ5qBFtZZ04"
+    },
+    {
+      "userId": "1",
+      "packageId": "2",
+      "name": "Paket Jumbo 25GB",
+      "price": 100000,
+      "date": "2026-04-18T08:51:50.125Z",
+      "id": "8mtrDwX0PnM"
+    },
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-18T08:52:06.627Z",
+      "id": "sWjlzOUSPuE"
+    },
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-19T19:42:57.861Z",
+      "id": "3Lkh-PLljzs"
+    },
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-19T19:43:53.473Z",
+      "id": "8I6TtWb_mLk"
+    },
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-19T21:30:48.172Z",
+      "id": "QR-g7zu7coQ"
+    },
+    {
+      "userId": "1",
+      "packageId": "2",
+      "name": "Paket Jumbo 25GB",
+      "price": 100000,
+      "date": "2026-04-19T21:35:28.217Z",
+      "id": "sbPYkI2trus"
+    },
+    {
+      "userId": "1",
+      "packageId": "1",
+      "name": "Paket Hemat 10GB",
+      "price": 50000,
+      "date": "2026-04-19T21:55:56.845Z",
+      "id": "7lAfsLA7vSY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
